@@ -1,2 +1,1 @@
-# computer-network-lab-test-
-This repository contains my Computer Networks lab experiment on router configuration using the console. It includes basic setup steps such as connecting to the router, assigning IP addresses, setting hostnames, configuring routing, and verifying network connectivity through commands and outputs.
+This repository contains my Computer Networks lab experiment demonstrating peer-to-peer (P2P) networks, simple LAN setup, and different network topologies. It includes basic configurations, connection setups, and testing of communication between devices to understand how networks are built and function.
